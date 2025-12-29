@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Pemetaan Tambang Batubara Samarinda</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="https://img.icons8.com/color/48/mine-cart.png" type="image/png">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <h1>Pemetaan Persebaran Lokasi Tambang Batubara di Kota Samarinda Berbasis Sistem Informasi Geografis Berbasis Web</h1>
+            <p class="subtitle">Davina Putri Izzati Gautama • Program Studi Sistem Informasi, Fakultas Teknik, Universitas Mulawarman</p>
+        </div>
+    </header>
+
+    <!-- Navigation Sidebar -->
+    <nav class="sidebar">
+        <ul>
+            <li><a href="#intro" onclick="showSection('intro')">Pendahuluan</a></li>
+            <li><a href="#tinjauan" onclick="showSection('tinjauan')">Tinjauan Pustaka</a></li>
+            <li><a href="#metode" onclick="showSection('metode')">Metode Penelitian</a></li>
+            <li><a href="#hasil" onclick="showSection('hasil')">Hasil dan Pembahasan</a></li>
+            <li><a href="#kesimpulan" onclick="showSection('kesimpulan')">Kesimpulan</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content container">
+        <!-- Interactive Map Section -->
+        <section class="map-section">
+            <h2>Peta Interaktif Persebaran Tambang</h2>
+            <p>Visualisasi spasial lokasi tambang batubara di Samarinda, sesuai tujuan penelitian untuk memudahkan pemahaman distribusi wilayah.</p>
+            <div class="map-container">
+                <iframe src="https://davinasi.github.io/peta_tambang_smd/" title="Peta Tambang Samarinda" allowfullscreen></iframe>
+            </div>
+            <div class="map-stats">
+                <div class="stat-item"><strong>26 IUP Aktif</strong><br>(Berdasarkan data ESDM 2025)</div>
+                <div class="stat-item"><strong>Kecamatan Utama</strong><br>Palaran, Samarinda Utara</div>
+                <div class="stat-item"><strong>Akhir Izin</strong><br>Hingga 2036</div>
+            </div>
+        </section>
+
+        <!-- Sections Content -->
+        <section id="intro" class="content-section active">
+            <h2>1. Pendahuluan</h2>
+            <p>Kota Samarinda merupakan salah satu wilayah di Kalimantan Timur yang memiliki aktivitas pertambangan batubara. Keberadaan tambang tersebut tersebar di beberapa lokasi sehingga diperlukan media yang mampu menampilkan informasi lokasi secara visual dan mudah dipahami. Sistem Informasi Geografis (SIG) dapat digunakan untuk menyajikan data spasial dalam bentuk peta digital yang informatif.</p>
+            <p>Pemanfaatan SIG berbasis web memungkinkan pengguna untuk mengakses peta tanpa memerlukan perangkat lunak khusus. Oleh karena itu, penelitian ini dilakukan untuk membuat peta persebaran lokasi tambang batubara di Kota Samarinda berbasis web sebagai media informasi yang sederhana dan mudah digunakan.</p>
+        </section>
+
+        <section id="tinjauan" class="content-section">
+            <h2>2. Tinjauan Pustaka</h2>
+            <h3>A. Sistem Informasi Geografis</h3>
+            <p>Digital forensik adalah proses sistematis yang mencakup identifikasi, pengumpulan, akuisisi, analisis, dan pelaporan bukti digital yang berkaitan dengan suatu insiden atau tindak kejahatan berbasis teknologi informasi. Menurut Casey (2011), digital forensik bertujuan untuk memperoleh dan menganalisis data digital dengan cara yang dapat diterima secara teknis dan hukum.</p>
+            <h3>B. Web Mapping</h3>
+            <p>Prinsip forensic soundness merupakan konsep fundamental dalam digital forensik yang menekankan pentingnya menjaga keutuhan dan keaslian data digital selama proses investigasi.</p>
+            <h3>C. Pemetaan Tambang</h3>
+            <p>Tools digital forensik merupakan perangkat lunak yang digunakan untuk membantu investigator dalam melakukan akuisisi dan analisis bukti digital.</p>
+        </section>
+
+        <section id="metode" class="content-section">
+            <h2>3. Metode Penelitian</h2>
+            <p>Metode penelitian yang digunakan dalam penelitian ini adalah metode deskriptif dengan pendekatan Sistem Informasi Geografis (SIG) menggunakan aplikasi Google Earth. Penelitian ini bertujuan untuk memetakan persebaran lokasi tambang batubara di Kota Samarinda secara visual dalam bentuk peta digital dua dimensi.</p>
+            <p>Tahapan penelitian dimulai dengan pengumpulan data berupa nama dan koordinat lokasi tambang batubara di wilayah Kota Samarinda. Data koordinat tersebut kemudian dimasukkan ke dalam aplikasi Google Earth untuk menampilkan posisi lokasi tambang pada permukaan peta. Setelah data ditampilkan, dilakukan proses visualisasi dengan pemberian penanda (marker) pada setiap lokasi tambang sehingga mudah dikenali.</p>
+            <p>Hasil visualisasi peta kemudian diekspor dalam bentuk gambar untuk digunakan sebagai bahan dokumentasi dan ditampilkan pada website sederhana. Tahap akhir penelitian adalah pengecekan tampilan peta untuk memastikan lokasi tambang dapat ditampilkan dengan jelas dan sesuai dengan tujuan penelitian.</p>
+        </section>
+
+        <section id="hasil" class="content-section">
+            <h2>4. Hasil dan Pembahasan</h2>
+            <p>Hasil dari penelitian ini berupa Peta Distribusi Spasial dan Peta SIG berbasis web yang menampilkan empat lokasi tambang batubara di Kota Samarinda. Setiap lokasi ditampilkan dalam bentuk marker pada peta digital. Ketika marker dipilih, akan muncul informasi singkat mengenai nama tambang dan lokasi wilayahnya.</p>
+            <h3>A. Peta Distribusi Spasial</h3>
+            <p>Peta Distribusi Spasial lokasi tambang batubara di Kota Samarinda disajikan dalam bentuk peta dua dimensi (2D) dengan menggunakan peta dasar Google Earth.</p>
+            <h3>B. Peta Sistem Informasi Geografis (SIG) Berbasis Web</h3>
+            <p>Peta Sistem Informasi Geografis (SIG) berbasis web dikembangkan menggunakan peta dasar OpenStreetMap yang bersifat open-source dan kompatibel untuk publikasi peta secara daring.</p>
+        </section>
+
+        <section id="kesimpulan" class="content-section">
+            <h2>5. Kesimpulan</h2>
+            <p>Berdasarkan hasil penelitian yang telah dilakukan, dapat disimpulkan bahwa Sistem Informasi Geografis (SIG) berbasis web dapat digunakan untuk memetakan persebaran lokasi tambang batubara di Kota Samarinda secara visual dan interaktif. Peta yang dibuat mampu menampilkan informasi lokasi tambang dalam bentuk titik pada peta dua dimensi yang mudah dipahami oleh pengguna. Implementasi peta ke dalam website satu halaman memberikan kemudahan akses tanpa memerlukan perangkat lunak khusus. Dengan demikian, peta SIG ini dapat dijadikan sebagai media informasi sederhana untuk menunjukkan persebaran wilayah tambang batubara di Kota Samarinda serta dapat dikembangkan lebih lanjut sesuai kebutuhan di masa mendatang.</p>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© 2025 • E-Mail: Davinaputriku@gmail.com</p>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" title="Kembali ke atas">↑</button>
+
+    <!-- JavaScript untuk Interaktivitas -->
+    <script>
+        // Tampilkan section berdasarkan klik nav
+        function showSection(sectionId) {
+            document.querySelectorAll('.content-section').forEach(section => {
+                section.classList.remove('active');
+            });
+            document.getElementById(sectionId).classList.add('active');
+        }
+
+        // Smooth scroll untuk link internal
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Back to top button
+        const backToTop = document.getElementById('backToTop');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 300) {
+                backToTop.style.display = 'block';
+            } else {
+                backToTop.style.display = 'none';
+            }
+        });
+        backToTop.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+    </script>
+</body>
+</html>
